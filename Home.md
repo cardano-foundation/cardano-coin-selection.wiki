@@ -1,5 +1,3 @@
-# cardano-coin-selection
+Welcome to the cardano-coin-selection wiki!
 
-Project wiki for [cardano-coin-selection](https://github.com/cardano-foundation/cardano-coin-selection).
-
-- [Logbook](Logbook) — development log
+You might want to start with the [Logbook](Logbook-February-2026) which is the project's journal.
