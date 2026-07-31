@@ -1,5 +1,9 @@
 # Logbook — April 2026
 
+> **Week of Monday 30th** — Routine CI upkeep: bumps `actions/checkout` from v4 to
+> v6 so the GitHub Actions workflows pick up Node.js 24, closing out a maintenance
+> PR opened at the tail of March.
+
 ## Thursday 2nd
 
 ### CI maintenance (PV)
